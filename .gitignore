@@ -1,0 +1,16 @@
+# Large data / model files – keep local, don't push to GitHub
+glove.6B.100d.gz
+*.gz
+*.pt
+*.bin
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Temp prediction files
+*_tmp.out
